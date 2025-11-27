@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Leads tracker",
+  "version": "1.0",
+  "description": "A simple Chrome extension to track leads.",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "image.png",
+      "48": "image.png",
+      "128": "image.png"
+    }
+  },
+  "icons": {
+    "16": "image.png",
+    "48": "image.png",
+    "128": "image.png"
+  },
+  "permissions": [
+    "tabs"
+  ]
+}
